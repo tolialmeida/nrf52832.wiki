@@ -1,2 +1,3 @@
 Welcome to the nrf52832 wiki!
+
 * Se descarga del SDK 15.2, se descomprime y se observa que se puede navegar a través del navegador. Se va a utilizar el softdevice s132 ya que soporta mayor configuración de bluetooth. (documentación), se baja la aplicación https://www.nordicsemi.com/Software-and-Tools/Software/nRF5-SDK
