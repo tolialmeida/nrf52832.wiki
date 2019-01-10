@@ -1,3 +1,4 @@
 Welcome to the nrf52832 wiki!
 
 * Se descarga del SDK 15.2 (documentación) aplicación https://www.nordicsemi.com/Software-and-Tools/Software/nRF5-SDK, se descomprime y se observa que la documentación se puede navegar a través del navegador. Se va a utilizar el softdevice s132 ya que soporta mayor configuración de bluetooth. (documentación). 
+* Se puede obtener wget https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/nRF5_SDK_15.2.0_9412b96.zip
